@@ -1,6 +1,6 @@
 # FocusFlow
 
-[Open the live study workspace](https://keerthivasan-art.github.io/FocusFlow/) · Day 04 of 30 · Keerthivasan A
+[Open the live study workspace](https://keerthivasan-art.github.io/FocusFlow/) · Keerthivasan A
 
 FocusFlow combines a Pomodoro timer, study planner and progress dashboard. Plan a topic, start a session and see how your study time adds up across subjects. The app runs in a browser or a Windows WebView2 window.
 
