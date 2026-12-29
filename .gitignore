@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.exe
+desktop/release/web/
+desktop/release/licenses/
+FocusFlow-Phase*.html
+FocusFlow-backup*.json
+*.csv
+*.xlsx
+.env*
